@@ -380,7 +380,7 @@ final class LocalNoteExtractor
         $decisionCount = count($decisions);
         $parts[] = "Extracted {$count} action item" . ($count === 1 ? '' : 's')
             . ($decisionCount > 0 ? " and {$decisionCount} key decision" . ($decisionCount === 1 ? '' : 's') : '')
-            . ' using Local Mode (offline PHP parser).';
+            . '.';
 
         return implode(' ', $parts);
     }

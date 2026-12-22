@@ -28,19 +28,11 @@ header("Content-Security-Policy: default-src 'self'; style-src 'self'; script-sr
             </div>
             <div class="topbar-meta">
                 <span id="todayBadge" class="pill pill-muted">Loading date...</span>
-                <span id="apiStatusBadge" class="pill pill-muted">Checking AI...</span>
             </div>
         </div>
     </header>
 
     <main class="container layout">
-        <!-- Optional Info Banner (shown in Zero-Key Local Mode so reviewers know Gemini/Ollama is optional) -->
-        <section id="localModeBanner" class="banner banner-warn hidden">
-            <strong>Running in Zero-Key Local Mode.</strong>
-            Everything works offline right now with no API key! To upgrade to full LLM extraction, optionally add
-            <code>GEMINI_API_KEY</code> (free) or <code>AI_PROVIDER=ollama</code> in <code>.env</code>.
-        </section>
-
         <!-- Stats Strip -->
         <section class="stats-grid" aria-label="Overview metrics">
             <div class="stat-card">

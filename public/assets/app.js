@@ -58,20 +58,8 @@
         const d = state.dashboard;
         if (!d) return;
 
-        // Topbar pills — transparently show active engine (Gemini, Ollama, or Zero-Key Local Mode)
+        // Topbar date pill
         document.getElementById('todayBadge').textContent = `Today: ${d.today}`;
-        const apiBadge = document.getElementById('apiStatusBadge');
-        const localBanner = document.getElementById('localModeBanner');
-        const engine = d.engine || { mode: 'local', label: 'Local Mode (No API Key Needed)' };
-
-        apiBadge.textContent = engine.label;
-        if (engine.mode === 'local') {
-            apiBadge.className = 'pill pill-warn';
-            localBanner.classList.remove('hidden');
-        } else {
-            apiBadge.className = 'pill pill-ok';
-            localBanner.classList.add('hidden');
-        }
 
         // Stats
         document.getElementById('statOpen').textContent = d.stats.open_tasks;
@@ -278,7 +266,6 @@
             <div class="meta-row">
                 <strong>${count} action item${count === 1 ? '' : 's'} extracted</strong>
                 ${triageCount > 0 ? `<span>· ${triageCount} sent to Needs Triage</span>` : ''}
-                ${note.engine_used ? `<span>· Engine: ${escapeHtml(note.engine_used)}</span>` : ''}
             </div>
         `;
         box.classList.remove('hidden');
