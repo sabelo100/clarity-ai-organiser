@@ -1,5 +1,7 @@
 # Clarity — AI Note Organiser
 
+**Live Demo:** [https://clarity-ai-organiser.onrender.com/](https://clarity-ai-organiser.onrender.com/) *(hosted on Render's free tier — may take ~30 seconds to wake up on first load)*
+
 An AI-powered personal organiser built with **PHP 8.2, SQLite, Vanilla JavaScript, and the Google Gemini API** for The Innoverse Junior Developer mini project.
 
 Paste in messy meeting notes, voice-note transcripts, or chaotic brain dumps and Clarity turns them into:
@@ -18,8 +20,8 @@ Paste in messy meeting notes, voice-note transcripts, or chaotic brain dumps and
 ### Quick Start (2 steps — Zero API Key Needed)
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
-   cd note-project
+   git clone https://github.com/sabelo100/clarity-ai-organiser.git
+   cd clarity-ai-organiser
    ```
 2. **Start the built-in PHP server**
    ```bash
