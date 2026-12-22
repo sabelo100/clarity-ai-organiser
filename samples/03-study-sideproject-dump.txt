@@ -1,0 +1,8 @@
+Brain dump - late night study & side project chaos:
+
+- Already pushed the auth bug fix to main yesterday (thank goodness, that was haunting me).
+- Database assignment: normalize the ER diagram to 3NF and submit on Canvas by 2026-12-24. High priority, counts 20%.
+- Side project (Invoice Tracker): fix the broken PDF export button — clients can't download receipts. No idea who broke it, maybe ask Devin to look at the template file, no deadline set yet.
+- Study group: book library room 4B for tomorrow afternoon so we can prep for the algorithms quiz.
+- Buy more coffee beans when I'm at the shops.
+- Naledi finished the presentation slides already, so we're good there, just need to rehearse the 5-minute pitch together on Friday.

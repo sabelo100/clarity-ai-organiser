@@ -1,0 +1,13 @@
+# Apache / XAMPP security rules
+# Prevent directory listing and block access to hidden files (.env, .git, etc.)
+Options -Indexes
+
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set Referrer-Policy "no-referrer"
+</IfModule>

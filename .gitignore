@@ -1,0 +1,15 @@
+# Secrets & local environment
+.env
+.env.local
+
+# Local SQLite database
+data/*.sqlite
+data/*.sqlite-journal
+data/*.sqlite-wal
+data/*.sqlite-shm
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

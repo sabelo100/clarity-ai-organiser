@@ -1,0 +1,5 @@
+Team FYI — Office Hours Over the Festive Break
+
+Just a quick heads-up for everyone: the Johannesburg office will be closed from 24 December 2026 through 3 January 2027 and reopens on Monday 4 January 2027 at 08:30.
+
+All production servers are on automated monitoring and the on-call rotation was already finalized last Friday. Enjoy the break and travel safely! No action required from anyone on this thread.

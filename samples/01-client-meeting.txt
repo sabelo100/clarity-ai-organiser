@@ -1,0 +1,15 @@
+Quick sync with Sipho & Lerato from Kasi Fresh Logistics — 22 Dec
+
+Sorry we started 10 mins late, load-shedding kicked in on Sipho's router lol.
+Anyway main goal is to automate their weekly WhatsApp order summary so Lerato stops copying orders into Excel every Friday night.
+
+Decisions:
+- We'll start with a simple Google Sheets + webhook prototype before touching their ERP.
+- Budget cap for phase 1 is R15k.
+
+Things discussed:
+- Lerato will export the last 4 weeks of anonymised order CSVs and email them by Thursday.
+- Sipho needs to confirm who owns the WhatsApp Business API account by tomorrow, otherwise we're blocked on webhook testing.
+- Someone should check whether their current hosting supports PHP 8.2 or if we should spin up a small cloud instance sometime next week.
+- I'll draft the 1-page technical scope and send it over by Monday 29 December.
+- Oh and Lerato already shared the brand logo folder last week so we don't need to chase that.
